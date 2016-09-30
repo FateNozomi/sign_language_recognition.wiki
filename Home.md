@@ -1,5 +1,10 @@
 Welcome to the sign_language_recognition wiki!
 
+Non-working signs:
+A,S
+K,V
+P,Q
+
 ## Guide:
 1. Install the respective MATLAB version required for Kinect sensor based on the table below.
 
